@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Human Typer
+Name[de]=Menschlicher Tipper
+Comment=Types pasted text like a human would
+Comment[de]=Tippt eingefügten Text wie ein Mensch
+Exec=human-typer
+Icon=input-keyboard
+Terminal=false
+Categories=Utility;GTK;
+Keywords=type;keyboard;autotype;tippen;

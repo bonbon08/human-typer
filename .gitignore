@@ -1,0 +1,9 @@
+/human-typer
+/tests/test_typer
+/compile_flags.txt
+*.o
+
+# Private Projektnotizen
+/projektidee.md
+/Struktur.md]
+/vorlagenidee.png
